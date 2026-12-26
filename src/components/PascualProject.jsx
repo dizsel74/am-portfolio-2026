@@ -58,7 +58,7 @@ const PascualProject = () => {
               {/* Columna Derecha: Párrafo */}
               <div className="col-span-12 lg:col-start-6 lg:col-span-7">
                 <p className="text-[clamp(15px,4vw,22px)] leading-relaxed text-[#4A4A4A] font-normal">
-                  Enterprise unifications succeed when the people buying come first: turning a patchwork of brands into one clear platform, backed by a design system that designers and developers both trust.
+                  Enterprise unifications succeed when the people buying come first: turning a patchwork of brands into one clear platform, backed by a design system that designers and developers trust.
                 </p>
               </div>
 
