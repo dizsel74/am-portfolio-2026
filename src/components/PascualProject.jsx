@@ -38,7 +38,7 @@ const PascualProject = () => {
         <GridContainer>
           <div className="col-span-12 lg:col-span-8">
             <span className="text-[12px] uppercase tracking-[0.2em] text-[#6B6B6B] font-medium">
-              Case Study / B2B Platform & Design System c
+              Case Study / B2B Platform & Design System
             </span>
             <h1 className="text-[clamp(60px,10vw,140px)] leading-[0.85] font-normal mt-6 mb-12 tracking-[-0.04em] text-[#1a1a1a]">
               PASCUAL
