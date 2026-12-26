@@ -113,7 +113,7 @@ function App() {
 
                   {/* PROYECTOS. Para activar un caso de estudio agrega su ruta en "to"; con to: null el CTA muestra "CASE STUDY COMING SOON". */}
                   {[
-                    { id: '01', role: 'UI DESIGNER', title: 'USAA', desc: 'Achieving cross-platform UX & UI consistency through Design System.', img: '/usaa_preview.webp', alt: 'USAA', to: '/work/usaa' },
+                    { id: '01', role: 'SENIOR UX/UI DESIGNER', title: 'USAA', desc: 'A focused Homeowners renewal flow members finish online: calls dropped 70% one quarter after launch.', img: '/usaa_preview.webp', alt: 'USAA Homeowners insurance', to: '/work/usaa' },
                     { id: '02', role: 'UX/UI DESIGN', title: 'GE Appliances', desc: "Visual redesign for brand's digital experience...", img: '/GE_1600X1000.webp', alt: 'GE', to: '/work/ge' },
                     { id: '03', role: 'UI DESIGNER', title: 'CAFÉ Appliances', desc: 'Modern and elegant aesthetic that defines luxury...', img: '/cafe_1600X1000.webp', alt: 'Café', to: '/work/cafe' },
                     { id: '04', role: 'UX RESEARCHER & UX/UI DESIGNER', title: 'Pascual', desc: 'UX/UI design and development for the B2B platform...', img: '/pascual_1600X1000.webp', alt: 'Pascual', to: '/work/pascual' },

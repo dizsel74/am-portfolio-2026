@@ -44,7 +44,7 @@ const KualaProject = () => {
               <span className="text-[12px] uppercase tracking-[0.2em] text-[#6B6B6B] font-medium">
                 Case Study / Order Through WhatsApp
               </span>
-              <span className="text-[12px] uppercase tracking-[0.15em] text-[#1a1a1a] border border-[#1a1a1a] rounded-full px-3 py-1">
+              <span className="text-[12px] uppercase tracking-[0.15em] text-[#1a1a1a] bg-[#ECEAE6] rounded-full px-3 py-1">
                 Client · kuala.fun · Role: Product UX/UI Designer
               </span>
             </div>
@@ -245,11 +245,11 @@ const KualaProject = () => {
             <span className="text-[12px] uppercase tracking-[0.2em] text-gray-400 mb-12 block">
               Next Project
             </span>
-            <Link to="/work/usaa" className="group block" aria-label="Navigate to the next project: USAA Design System">
+            <Link to="/work/usaa" className="group block" aria-label="Navigate to the next project: USAA Homeowners Renewal">
               <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-8">
                 <div className="max-w-2xl">
                   <h2 className="text-[clamp(40px,8vw,90px)] font-normal leading-[1] tracking-tighter transition-all duration-700 group-hover:text-[#767676]">
-                    USAA<br />Design System
+                    USAA<br />Homeowners Renewal
                   </h2>
                 </div>
                 <div className="pb-4">

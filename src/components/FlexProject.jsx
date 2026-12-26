@@ -44,7 +44,7 @@ const FlexProject = () => {
               <span className="text-[12px] uppercase tracking-[0.2em] text-[#6B6B6B] font-medium">
                 Case Study / Two Audiences, One Lead
               </span>
-              <span className="text-[12px] uppercase tracking-[0.15em] text-[#1a1a1a] border border-[#1a1a1a] rounded-full px-3 py-1">
+              <span className="text-[12px] uppercase tracking-[0.15em] text-[#1a1a1a] bg-[#ECEAE6] rounded-full px-3 py-1">
                 Assessment · Role: Product / Brand Designer
               </span>
             </div>
